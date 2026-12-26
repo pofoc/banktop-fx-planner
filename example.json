@@ -1,0 +1,19 @@
+{
+  "amounts": [
+    900,
+    1500,
+    2000
+  ],
+  "offers": [
+    {
+      "rubPerUnit": 90,
+      "feeBps": 100,
+      "fixedRub": 150
+    },
+    {
+      "rubPerUnit": 91,
+      "feeBps": 0,
+      "fixedRub": 0
+    }
+  ]
+}
